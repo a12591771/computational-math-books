@@ -54,7 +54,7 @@
                 frameborder="0" allow="autoplay; fullscreen"
                 allowfullscreen></iframe>
 
-    帝国理工学院的学生也可以`在 Panopto 上观看此视频 <https://imperial.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e524a811-b08b-4379-b821-ac9f00eb4b0e>`__
+        帝国理工学院的学生也可以`在 Panopto 上观看此视频 <https://imperial.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e524a811-b08b-4379-b821-ac9f00eb4b0e>`__
 
 为了实现有限元方法，我们需要在单元上对函数积分，这就要求我们知道哪些基函数在给定单元上非零。对于有限元方法所用的函数空间，这些基函数对应的节点位于与该单元邻接的拓扑实体上，也就是构成该单元的顶点、边和（在三维中）面，以及单元本身。因此，网格的一项作用是提供查询功能，以便找出与给定单元邻接的低维网格实体。
 
@@ -130,11 +130,11 @@ Python 中的网格实现
 
         帝国理工学院的学生也可以`在 Panopto 上观看此视频 <https://imperial.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8cc7003a-5e13-4be3-b853-ac9f00eb4b40>`__
 
- :class:`~fe_utils.mesh.Mesh` 类实现了一维和二维网格对象。给定组成每个单元的顶点列表后，它会构造其余的邻接函数，并记录顶点坐标。
+:class:`~fe_utils.mesh.Mesh` 类实现了一维和二维网格对象。给定组成每个单元的顶点列表后，它会构造其余的邻接函数，并记录顶点坐标。
 
 :class:`~fe_utils.mesh.UnitSquareMesh` 类创建一个 :class:`~fe_utils.mesh.Mesh` 对象，对应于单位正方形的规则三角网格。类似地，:class:`~fe_utils.mesh.UnitIntervalMesh` 类也能为单位一维网格完成相应的（相当简单的）工作。
 
-你可以使用 ``plot_mesh`` 脚本查看这些网格中网格实体的编号。运行：：
+你可以使用 ``plot_mesh`` 脚本查看这些网格中网格实体的编号。运行::
 
   plot_mesh -h
 

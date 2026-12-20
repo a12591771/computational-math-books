@@ -254,7 +254,7 @@
       ``fe_utils.solvers.mastery.py`` 文件里。代码的收敛性测试已提供，位于
       ``test/test_12_mastery_convergence.py``。
 
-      你需要通过 Blackboard 提交 mastery 练习的答案；事实上，整个实现练习也都通过 Blackboard 提交。请提交一份 PDF，其中包含上述推导，并提供你希望评分的那次提交的 git sha1。
+      你需要通过 Blackboard 提交 mastery 练习的作业。事实上，整个实现练习也都要通过 Blackboard 提交。请提交一份 PDF，其中包含上述推导，并提供你希望评分的那次提交的 git sha1。
 
    .. hint::
 

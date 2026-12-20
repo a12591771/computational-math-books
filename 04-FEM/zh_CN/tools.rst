@@ -7,7 +7,7 @@
     2. Git（我们将使用的版本控制系统）。
     3. 支持 Python 的文本编辑器。推荐使用 Visual Studio Code，本课程的所有说明都将以你使用该编辑器为前提。
 
-各种操作系统下这些软件包的安装说明链接，可在教材《:doc:`面向数学专业学生的 Python 面向对象编程
+各种操作系统下这些软件的安装说明链接，可在教材《:doc:`面向数学专业学生的 Python 面向对象编程
 <pop:installation>`》的网站上找到。
 
 Python 
@@ -34,7 +34,7 @@ Git
 
 .. proof:exercise::
 
-    安装 Git，并完成《面向数学家的 Python 面向对象程序设计》中的 :doc:`Git 附录 <pop:a2_git>`。
+    安装 Git，并完成《面向数学专业学生的 Python 面向对象编程》中的 :doc:`Git 附录 <pop:a2_git>`。
 
     接下来，前往 Software Carpentry 完成 `Git 教程 <https://swcarpentry.github.io/git-novice/>`_。
 
@@ -56,5 +56,5 @@ Visual Studio Code 是一款支持 Python 的集成开发环境（IDE）。这�
 
 .. proof:exercise:: 
 
-    如果你不熟悉 Linux 命令行，请至少阅读 `Software Carpentry Unix Shell 课程
-    <https://swcarpentry.github.io/shell-novice/>`__ 的前两节。该指南介绍的是 Bash shell，但 zsh 和 Windows PowerShell 使用的命令也非常相似。
+    如果你不熟悉 Linux 命令行，请至少跟着 `Software Carpentry Unix Shell 课程
+    <https://swcarpentry.github.io/shell-novice/>`__ 的前两节逐步练习。该指南介绍的是 Bash shell，但 zsh 和 Windows PowerShell 使用的命令也非常相似。

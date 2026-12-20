@@ -2,6 +2,8 @@
 
 **[数值计算基础 · 中文在线阅读](https://a12591771.github.io/computational-math-books/)** · [牛顿法](https://a12591771.github.io/computational-math-books/newton) · [Python](https://a12591771.github.io/computational-math-books/setup-2) · [英文原站](https://fncbook.com/)
 
+**[有限元：分析与实现 · 中文在线阅读](https://a12591771.github.io/computational-math-books/fem/)** · [理论](https://a12591771.github.io/computational-math-books/fem/L1_introduction.html) · [实现](https://a12591771.github.io/computational-math-books/fem/implementation.html) · [英文原站](https://finite-element.github.io/)
+
 > **个人自用与版权声明**：本仓库为个人学习计算数学而整理，仅供学习、研究，不用于商业用途。原著、插图、代码等权利归各自权利人所有，具体许可以上游为准。中文译稿为非官方 AI 辅助翻译，如有歧义请以原文为准。
 >
 > **如有侵权，请联系删除。** 请通过 [GitHub Issues](https://github.com/a12591771/computational-math-books/issues/new) 提供相关文件或下载链接及权利说明，我会尽快核实并处理。请勿在公开 Issue 中填写敏感个人信息。

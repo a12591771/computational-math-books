@@ -212,7 +212,7 @@
    :func:`~fe_utils.finite_elements.lagrange_points`。请确保你的算法也能处理一维单元。代码的一些基本测试见
    ``test/test_02_lagrange_points.py``。你也可以通过运行以下命令，在三角形上测试你的 Lagrange 点:: 
 
-     绘制拉格朗日点 degree
+     plot_lagrange_points degree
    
    其中，:data:`degree` 是要绘制的点的次数。
 
@@ -527,7 +527,7 @@
    
    f_i = \phi_i^*(f)
 
-其中，`\phi_i^*` 是与基函数 `\phi_i` 关联的节点。我们只关注那些作为其函数输入点取值的节点，因此有：
+其中，`\phi_i^*` 是与基函数 `\phi_i` 关联的节点。我们这里只考虑由函数在某点处取值定义的节点，因此有：
 
 .. math::
    :label:
@@ -554,6 +554,6 @@
 
 .. rubric:: 脚注
 
-.. [#vandermonde] `范德蒙矩阵
+.. [#vandermonde] `范德蒙德矩阵
                   <http://mathworld.wolfram.com/VandermondeMatrix.html>`__
                   是广义范德蒙矩阵在一维情形下的特例。

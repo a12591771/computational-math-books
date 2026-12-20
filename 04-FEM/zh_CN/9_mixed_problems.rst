@@ -200,15 +200,15 @@
 向量值空间中的函数绘图
 ..........................................
 
-到目前为止，我们用彩色曲面图绘制二维标量函数，但这种方法不容易推广到向量量。相反，一种常用的可视化方法是箭矢图，它用一组箭头表示函数在一组点上的取值。对于这里的用途，相关函数空间的节点是很好的取值点。:numref:`qplot` 给出了所需的代码。注意，在第 3 行，我们将函数 `f(x)=x` 插值到函数空间中，从而得到节点位置的全局坐标列表。在第 6 行和第 7 行，我们利用对节点排序方式的了解，从基函数系数列表中还原向量值。
+到目前为止，我们用彩色曲面图绘制二维标量函数，但这种方法不容易推广到向量量。相反，一种常用的可视化方法是箭头图，它用一组箭头表示函数在一组点上的取值。对于这里的用途，相关函数空间的节点是很好的取值点。:numref:`qplot` 给出了所需的代码。注意，在第 3 行，我们将函数 `f(x)=x` 插值到函数空间中，从而得到节点位置的全局坐标列表。在第 6 行和第 7 行，我们利用对节点排序方式的了解，从基函数系数列表中还原向量值。
 
 .. _qplot:
 
 .. code-block:: python3
-    :caption: Code implementing quiver plots to visualise functions in vector
-        function spaces. This code should be added to
-        :meth:`~fe_utils.function_spaces.Function.plot()` immediately after the
-        definition of :data:`fs`.
+    :caption: 用于绘制向量值函数空间中函数的箭头图的代码。应将此代码添加到
+        :meth:`~fe_utils.function_spaces.Function.plot()` 中，紧接在
+        定义 :data:`fs` 之后。
+
     :linenos:
 
     if isinstance(fs.element, VectorFiniteElement):
@@ -227,8 +227,8 @@
 .. _quiverplotcode:
 
 .. code-block:: python3
-    :caption: Creation of a vector function space, interpolation of a given
-        function into it, and subsequent plot creation. 
+    :caption: 创建向量函数空间，将给定函数插值到该空间中，
+        然后绘制函数图。
     :linenos:
 
     from fe_utils import *
@@ -248,7 +248,7 @@
 .. figure:: _static/quiver.png
     :width: 70%
     
-    运行 :numref:`quiverplotcode` 得到的箭矢图。
+    运行 :numref:`quiverplotcode` 得到的箭头图。
 
 求解向量值系统
 .............................
@@ -279,8 +279,8 @@ Stokes 方程定义在混合函数空间 `W = V \times Q` 上。这里的“混�
 .. math::
     :label:
 
-    \{\omega_i\}_{i=0}^{m+n-1}=\{(\phi_i, 0)\}_{i=0}^{m-1} \cup \{(0,
-    \psi_{j-n})\}_{j=m}^{m+n-1}.
+    \\{\\omega_i\\}_{i=0}^{m+n-1}=\\{(\\phi_i, 0)\\}_{i=0}^{m-1} \\cup \\{(0,
+    \\psi_{j-m})\\}_{j=m}^{m+n-1}.
     
 于是，我们可以像预期的那样，将 `w\in W` 写成 `w=w_i\omega_i`，这与有限元空间中的函数写法相同。混合空间 `W` 的笛卡尔积结构意味着，前 `m` 个系数就是 `V` 的基函数对应的系数，后 `n` 个系数则对应 `Q` 的基函数。因此，完整的混合有限元系统就是一个由分块矩阵和分块向量构成的线性系统。暂且不考虑边界条件（包括压力约束），该系统具有如下形式：
 
@@ -316,7 +316,7 @@ Stokes 方程定义在混合函数空间 `W = V \times Q` 上。这里的“混�
 
     P_i = p_i = w_{i+m}.
 
-因此，组装混合问题，就是组装若干我们已经遇到过的有限维算子，再将它们组合成完整的分块矩阵和右端向量。求解系统后，还需将所得解向量拆分，并将各部分解释为 `u` 和 `p` 的系数。注意，在 :eq:`blocks` 中，等式右端的指标 `i` 和 `j` 顺序与左端相反。这反映了矩阵指标与双线性形式自变量的约定不同，也是在这个领域里令人困惑不已的一个根源。
+因此，组装混合问题，就是组装若干我们已经遇到过的有限元算子，再将它们组合成完整的分块矩阵和右端向量。求解系统后，还需将所得解向量拆分，并将各部分解释为 `u` 和 `p` 的系数。注意，在 :eq:`blocks` 中，等式右端的指标 `i` 和 `j` 顺序与左端相反。这反映了矩阵指标与双线性形式自变量的约定不同，也是在这个领域里令人困惑不已的一个根源。
 
 组装分块系统
 ........................
@@ -445,7 +445,7 @@ Stokes 方程定义在混合函数空间 `W = V \times Q` 上。这里的“混�
 
     1. 实现 :class:`VectorFiniteElement`。 
     2. 对 :class:`~fe_utils.function_spaces.Function` 作必要的修改，
-       以便将值插值到向量值函数中，并绘制箭矢图。
+       以便将值插值到向量值函数中，并绘制箭头图。
     3. 为所选的斯托克斯方程制造解组装并求解所需的混合系统。
     4. 计算混合解相对于解析解的 `L^2` 误差。
     

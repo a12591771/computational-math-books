@@ -1,7 +1,7 @@
 .. only:: latex
 
    ============================================
-   有限元、分析与实现
+   有限元：数值分析与实现
    ============================================
 
    .. raw:: latex
@@ -49,37 +49,37 @@
             - 数值分析
             - 实现
         *   - 1
-            - 学到:numref:`练习
+            - 完成至:numref:`练习
               {number}<def-robin>`（含）。
             - 完成 :doc:`tools` 和 :doc:`implementation` 中的背景教程和安装工作。
         *   - 2
-            - 学到:numref:`练习
+            - 完成至:numref:`练习
               {number}<exe-1d-lagrange-basis>`（含）。
-            - 学到:numref:`quadrature` 结束。
+            - 完成至:numref:`quadrature`。
         *   - 3
-            - 学到:numref:`定义 {number}<P1unisolve>`（含）。
-            - 学到:numref:`练习 {number}<ex-vandermonde>`（含）。
+            - 完成至:numref:`定义 {number}<P1unisolve>`（含）。
+            - 完成至:numref:`练习 {number}<ex-vandermonde>`（含）。
         *   - 4
-            - 学到:numref:`练习 {number}<exer-argyris>`（含）。
-            - 学到:numref:`练习 {number}<ex-tabulate>`（含）。
+            - 完成至:numref:`练习 {number}<exer-argyris>`（含）。
+            - 完成至:numref:`练习 {number}<ex-tabulate>`（含）。
         *   - 5
-            - 学到:numref:`定义
+            - 完成至:numref:`定义
               {number}<def-averaged-taylor>`（含）。
-            - 学到:numref:`secfinitelement` 结束。
+            - 完成:numref:`secfinitelement`。
         *   - 6
-            - 学到:numref:`引理 {number}<IerrK1>`（含）。
-            - 学到:numref:`练习 {number}<ex-local>`（含）。
+            - 完成至:numref:`引理 {number}<IerrK1>`（含）。
+            - 完成至:numref:`练习 {number}<ex-local>`（含）。
         *   - 7
-            - 学到:numref:`练习 {number}<exe-pure-neumann>`（含）。
-            - 学到:numref:`secfunctionspaces` 结束。
+            - 完成至:numref:`练习 {number}<exe-pure-neumann>`（含）。
+            - 完成:numref:`secfunctionspaces`。
         *   - 8
-            - 学到:numref:`fe_problems` 结束。
-            - 学到:numref:`secfunctions` 结束。
+            - 完成:numref:`fe_problems`。
+            - 完成:numref:`secfunctions`。
         *   - 9
-            - 学到:numref:`定理 {number}<thm-cea>`（含）。
-            - 学到:numref:`secdirichlet` 结束。
+            - 完成至:numref:`定理 {number}<thm-cea>`（含）。
+            - 完成:numref:`secdirichlet`。
         *   - 10
-            - 学到:numref:`convergence` 结束。硕士生、四年级 MSci 学生和 MRes 学生请阅读进阶内容。
+            - 完成:numref:`convergence`。硕士生、四年级 MSci 学生和 MRes 学生请阅读进阶内容。
             - 完成进阶练习；三年级学生可利用这段时间补上进度。
 
    .. image:: _static/brenner_scott.png
@@ -119,7 +119,7 @@
 
    往年试卷
    ~~~~~~~~~~~~~~~~
-   请注意，2015—2018 年的考试没有掌握性考核部分，因此试卷共有四道题。从 2019 年起，试卷包含四道题，另加一道面向四年级本科生／硕士学位学分的掌握性考核题。2024 年掌握性考核题的主题与 2021—2023 年相同，即 Stokes 方程的有限元方法。往年该题的主题则有所不同。 
+   请注意，2015—2018 年的考试没有掌握性考核部分，因此试卷共有四道题。从 2019 年起，试卷包含四道常规题，另有一道面向四年级本科生及硕士生的掌握性考核题。2024 年掌握性考核题的主题与 2021—2023 年相同，即 Stokes 方程的有限元方法。往年该题的主题则有所不同。
 
    * `2018 年试卷 <_static/FEExam-2018.pdf>`__ 和 `答案 <_static/FEExam-2018-soln.pdf>`__
    * `2019 年试卷 <_static/FEExam-2019.pdf>`__ 和 `答案 <_static/FEExam-2019-solns.pdf>`__

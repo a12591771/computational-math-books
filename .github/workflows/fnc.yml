@@ -1,9 +1,9 @@
-name: FNC Chinese book
+name: FNC and FEM Chinese books
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['01-FNC/**', '.github/workflows/fnc.yml']
+    paths: ['01-FNC/**', '04-FEM/**', '.github/workflows/fnc.yml']
 permissions:
   contents: read
   pages: write
@@ -19,7 +19,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          sparse-checkout: 01-FNC
+          sparse-checkout: |
+            01-FNC
+            04-FEM
       - uses: actions/checkout@v4
         with:
           repository: fncbook/fnc
@@ -30,7 +32,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: pip install PyYAML
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install PyYAML -r 04-FEM/site/requirements.txt
       - run: python 01-FNC/site/prepare.py
       - run: npm install -g mystmd@1.15.0
       - name: Build MyST
@@ -39,6 +44,11 @@ jobs:
           BASE_URL: /computational-math-books
         run: myst build --html
       - run: python 01-FNC/site/post.py
+      - name: Build FEM with Sphinx
+        run: |
+          python 04-FEM/site/prepare.py "$RUNNER_TEMP/fem-source"
+          python -m sphinx -q -b html -d "$RUNNER_TEMP/fem-cache" "$RUNNER_TEMP/fem-source" book/_build/html/fem
+          test -s book/_build/html/fem/index.html && test -s book/_build/html/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: book/_build/html

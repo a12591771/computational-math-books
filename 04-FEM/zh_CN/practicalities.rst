@@ -11,7 +11,7 @@
 认证
 ----
 
-本课程是数学专业三、四年级本科生以及 `应用数学理学硕士课程
+本课程是数学及 JMC 专业三、四年级本科生以及 `应用数学理学硕士课程
 <http://www.imperial.ac.uk/study/pg/courses/mathematics/applied-mathematics/>`_ 的认证选修课。帝国理工学院其他有意选修本课程的学生，请先联系授课教师。
 
 预备知识
