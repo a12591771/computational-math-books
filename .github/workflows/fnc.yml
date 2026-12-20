@@ -1,0 +1,46 @@
+name: FNC Chinese book
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['01-FNC/**', '.github/workflows/fnc.yml']
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: fnc-pages
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: 01-FNC
+      - uses: actions/checkout@v4
+        with:
+          repository: fncbook/fnc
+          ref: ba680e51de177c25983e5ae6921e3979dbb80850
+          path: book
+          submodules: true
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install PyYAML
+      - run: python 01-FNC/site/prepare.py
+      - run: npm install -g mystmd@1.15.0
+      - name: Build MyST
+        working-directory: book
+        env:
+          BASE_URL: /computational-math-books
+        run: myst build --html
+      - run: python 01-FNC/site/post.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: book/_build/html
+      - id: deployment
+        uses: actions/deploy-pages@v4
