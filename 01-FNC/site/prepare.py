@@ -22,4 +22,7 @@ def headings(nodes):
             item['title']={'Preface':'前言','Appendices':'附录','Overview':'概述','Julia codes':'Julia 代码','Python codes':'Python 代码','MATLAB codes':'MATLAB 代码'}.get(item['title'],item['title'])
         headings(item.get('children',[]))
 headings(d['project']['toc'])
+# The three appendices share the filename setup.md. MyST disambiguates them in TOC order.
+for item in site['nav']:
+    item['url']={'Julia':'/setup','MATLAB':'/setup-1','Python':'/setup-2'}[item['title']]
 (b/'myst.yml').write_text(yaml.safe_dump(d,allow_unicode=True,sort_keys=False))

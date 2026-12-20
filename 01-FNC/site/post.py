@@ -14,4 +14,8 @@ else:
 script=Path('01-FNC/site/reader.js').read_text();(h/'reader.js').write_text(script)
 for p in h.rglob('*.html'):
     s=p.read_text(); s=s.replace('</head>','<meta name="robots" content="noindex"><script defer src="/computational-math-books/reader.js"></script></head>');p.write_text(s)
+# Preserve bookmarked language shortcuts, including links in the original preface.
+for lang,target in [('julia','setup'),('matlab','setup-1'),('python','setup-2')]:
+    assert any((h/p).exists() for p in [target+'.html',target+'/index.html']),target
+    (h/(lang+'.html')).write_text(f'<meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./{target}"><a href="./{target}">{lang}</a>')
 (h/'.nojekyll').touch()
